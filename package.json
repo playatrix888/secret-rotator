@@ -1,0 +1,25 @@
+{
+  "name": "secret-rotator",
+  "version": "1.0.0",
+  "description": "Automated secret rotation - track ages, rotate or alert when stale",
+  "main": "index.js",
+  "bin": {
+    "secret-rotate": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js check"
+  },
+  "keywords": [
+    "secrets",
+    "rotation",
+    "security",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1"
+  }
+}
